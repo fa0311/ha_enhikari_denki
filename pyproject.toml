@@ -9,7 +9,7 @@ dependencies = []
 
 [dependency-groups]
 dev = [
-    "beautifulsoup4==4.13.3",
+    "beautifulsoup4>=4.13.3",
     "pytest-homeassistant-custom-component",
     "ruff",
 ]
