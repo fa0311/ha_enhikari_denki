@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "enひかり電気",
+        "description": "Sign in with the account you use on the enひかり電気 statement page (ご利用明細確認).",
+        "data": {
+          "username": "Customer ID",
+          "password": "Password"
+        },
+        "data_description": {
+          "username": "The お客様ID printed on your contract documents, for example CAF0000000000."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate enひかり電気",
+        "description": "The password for {customer_id} was rejected. Enter the current password.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the enひかり電気 site.",
+      "invalid_auth": "The customer ID or password is incorrect.",
+      "unknown": "The site returned an unexpected page. Check the logs."
+    },
+    "abort": {
+      "already_configured": "This customer ID is already configured.",
+      "reauth_successful": "Re-authentication was successful."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "billing_month": { "name": "Latest statement month" },
+      "energy_usage": { "name": "Monthly energy usage" },
+      "total_cost": { "name": "Monthly total cost" },
+      "basic_charge": { "name": "Basic charge" },
+      "energy_charge": { "name": "Energy charge" },
+      "renewable_levy": { "name": "Renewable energy levy" },
+      "discount": { "name": "Government subsidy discount" },
+      "renewable_levy_rate": { "name": "Renewable energy levy rate" }
+    }
+  },
+  "exceptions": {
+    "invalid_auth": {
+      "message": "The customer ID or password was rejected."
+    },
+    "update_failed": {
+      "message": "Failed to fetch the statements: {error}"
+    }
+  }
+}

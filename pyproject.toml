@@ -1,0 +1,47 @@
+[project]
+name = "ha_enhikari_denki"
+version = "0.1.0"
+description = "Home Assistant custom integration for enひかり電気 monthly statements"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.14.2"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "beautifulsoup4==4.13.3",
+    "pytest-homeassistant-custom-component",
+    "ruff",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py314"
+
+[tool.ruff.lint]
+select = [
+    "A", "ASYNC", "B", "C4", "D", "DTZ", "E", "F", "FURB", "G", "I", "LOG",
+    "N", "PERF", "PIE", "PL", "PT", "PTH", "RET", "RUF", "S", "SIM", "SLF",
+    "T20", "TC", "TID", "TRY", "UP", "W",
+]
+ignore = [
+    "D203", "D213", # conflict with D211 / D212
+    "RUF001", "RUF002", "RUF003", # Japanese text is intentional
+    "PLR2004", # column counts read fine inline
+    "TC001", "TC002", "TC003", # Home Assistant needs runtime imports
+    "TRY003", # short messages at the raise site are clearer
+]
+
+[tool.ruff.lint.isort]
+force-sort-within-sections = true
+known-first-party = ["custom_components", "homeassistant"]
+combine-as-imports = true
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S105"]

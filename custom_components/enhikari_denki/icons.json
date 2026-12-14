@@ -1,0 +1,14 @@
+{
+  "entity": {
+    "sensor": {
+      "billing_month": { "default": "mdi:calendar-month" },
+      "energy_usage": { "default": "mdi:lightning-bolt" },
+      "total_cost": { "default": "mdi:cash" },
+      "basic_charge": { "default": "mdi:cash" },
+      "energy_charge": { "default": "mdi:cash" },
+      "renewable_levy": { "default": "mdi:solar-power" },
+      "discount": { "default": "mdi:cash-minus" },
+      "renewable_levy_rate": { "default": "mdi:solar-power" }
+    }
+  }
+}

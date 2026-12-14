@@ -1,0 +1,13 @@
+{
+  "domain": "enhikari_denki",
+  "name": "enひかり電気",
+  "codeowners": ["@fa0311"],
+  "config_flow": true,
+  "dependencies": ["recorder"],
+  "documentation": "https://github.com/fa0311/ha_enhikari_denki",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/fa0311/ha_enhikari_denki/issues",
+  "requirements": ["beautifulsoup4==4.13.3"],
+  "version": "0.1.0"
+}

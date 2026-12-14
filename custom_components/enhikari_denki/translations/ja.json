@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "enひかり電気",
+        "description": "enひかり電気の「ご利用明細確認」ページで使っているアカウントでログインします。",
+        "data": {
+          "username": "お客様ID",
+          "password": "パスワード"
+        },
+        "data_description": {
+          "username": "契約書類に記載されているお客様ID(例: CAF0000000000)。"
+        }
+      },
+      "reauth_confirm": {
+        "title": "enひかり電気の再認証",
+        "description": "{customer_id} のパスワードが拒否されました。現在のパスワードを入力してください。",
+        "data": {
+          "password": "パスワード"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "enひかり電気のサイトに接続できませんでした。",
+      "invalid_auth": "お客様IDまたはパスワードが正しくありません。",
+      "unknown": "サイトが想定外のページを返しました。ログを確認してください。"
+    },
+    "abort": {
+      "already_configured": "このお客様IDは既に設定されています。",
+      "reauth_successful": "再認証に成功しました。"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "billing_month": { "name": "最新の明細月" },
+      "energy_usage": { "name": "月間使用量" },
+      "total_cost": { "name": "月間料金合計" },
+      "basic_charge": { "name": "基本料" },
+      "energy_charge": { "name": "ご利用料金" },
+      "renewable_levy": { "name": "再エネ賦課金" },
+      "discount": { "name": "政府の支援による値引き" },
+      "renewable_levy_rate": { "name": "再エネ賦課金単価" }
+    }
+  },
+  "exceptions": {
+    "invalid_auth": {
+      "message": "お客様IDまたはパスワードが拒否されました。"
+    },
+    "update_failed": {
+      "message": "明細の取得に失敗しました: {error}"
+    }
+  }
+}
